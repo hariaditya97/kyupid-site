@@ -150,8 +150,7 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: radial-gradient(circle at center, rgba(107, 92, 231, 0.16), transparent 72%);
-  border-radius: var(--radius-lg);
+  background: radial-gradient(closest-side, rgba(107, 92, 231, 0.18), transparent);
   padding: 0;
 }
 
@@ -243,8 +242,6 @@ a:hover {
   height: auto;
   display: block;
   margin: 0 auto;
-  border-radius: 36px;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
 }
 
 /* Feature Rows */
@@ -939,6 +936,11 @@ a:hover {
     gap: 32px;
   }
 
+  .hero-visual {
+    min-height: auto;
+    padding: 12px 0;
+  }
+
   .spoil-visual-box {
     height: 240px;
   }
@@ -1099,7 +1101,7 @@ a:hover {
           <div class="testimonials-controls-wrap">
             <div class="installs-stat-pill" aria-label="Install and rating statistics">
               <div class="stat-block">
-                <span class="stat-value">200K+</span>
+                <span class="stat-value">500K+</span>
                 <span class="stat-label">Installs across iOS &amp; Android</span>
               </div>
               <div class="stat-divider" aria-hidden="true"></div>
@@ -1328,7 +1330,7 @@ a:hover {
       </nav>
     </div>
 
-    <p class="footer-credit">Built with <span class="footer-heart" aria-label="love">&hearts;</span> in India by Rahul Ramakrishna and Hari Aditya</p>
+    <p class="footer-credit">Built with <span class="footer-heart" aria-label="love">&hearts;</span> by Rahul Ramakrishna and Hari Aditya</p>
 
     <div class="footer-compact-bottom">
       <div class="footer-legal-inline">
@@ -1346,7 +1348,6 @@ a:hover {
       </div>
     </div>
   </div>
-  <div class="footer-watermark" aria-hidden="true">Kyupid</div>
 </footer>
 
   <script>
