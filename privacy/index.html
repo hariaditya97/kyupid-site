@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Kyupid</title>
+  <meta name="description" content="Privacy Policy for Kyupid, the shared productivity app for couples." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Privacy Policy — Kyupid" />
+  <meta property="og:description" content="Privacy Policy for Kyupid, the shared productivity app for couples." />
+  <meta property="og:image" content="../assets/organise-lives.png" />
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="../assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+/* Kyupid Static Site Stylesheet - Dark Minimalist Couples Productivity Aesthetic */
+:root {
+  --bg-canvas: #0e1012;
+  --bg-surface: #16181c;
+  --bg-card: #1d2025;
+  --text-primary: #ffffff;
+  --text-secondary: #c4c7d0;
+  --text-muted: #8b909e;
+  --accent-coral: #e56b52;
+  --accent-purple: #6b5ce7;
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --max-width: 1120px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #0e1012 !important;
+  color: #ffffff !important;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Header / Nav */
+.site-header {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  background-color: #0e1012;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.brand-lockup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.brand-logo-img {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+
+.brand-tagline {
+  font-size: 0.85rem;
+  color: var(--accent-coral);
+  font-weight: 500;
+  padding-left: 0;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.nav-links a {
+  color: var(--text-secondary);
+  transition: color 0.15s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+  padding: 56px 0 56px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.hero-visual {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, rgba(107, 92, 231, 0.16), transparent 72%);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+}
+
+.lottie-hero-stage {
+  width: 100%;
+  max-width: 460px;
+  aspect-ratio: 1 / 1;
+}
+
+.hero-headline {
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  margin: 0 0 20px;
+}
+
+.hero-subcopy {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+  margin: 0 0 30px;
+  max-width: 500px;
+}
+
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.store-badge-link {
+  display: inline-block;
+  line-height: 0;
+  border-radius: 10px;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.store-badge-link:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+  text-decoration: none;
+}
+
+.store-badge-img {
+  height: 52px;
+  width: auto;
+  display: block;
+}
+
+/* Showcase Banner */
+.showcase-section {
+  padding: 64px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.vertical-stack-headline {
+  font-size: clamp(2.4rem, 4.4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin: 0 0 18px;
+}
+
+.showcase-subnote {
+  font-size: 1.02rem;
+  color: var(--text-secondary);
+  margin: 0;
+  max-width: 320px;
+}
+
+.phone-mockups {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.phone-mockup-img {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 36px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+/* Feature Rows */
+.features-section {
+  padding: 64px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.feature-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 64px;
+}
+
+.feature-row:last-child {
+  margin-bottom: 0;
+}
+
+.feature-row.reverse .feature-visual {
+  order: 2;
+}
+
+.feature-row.reverse .feature-copy {
+  order: 1;
+}
+
+.feature-visual {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 360px;
+}
+
+.feature-img {
+  width: 100%;
+  max-width: 340px;
+  max-height: 340px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.feature-heading {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 700;
+  margin: 0 0 14px;
+  letter-spacing: -0.02em;
+}
+
+.feature-text {
+  font-size: 1.08rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Spoil Each Other Banner */
+.spoil-banner {
+  padding: 64px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.spoil-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.spoil-headline {
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.spoil-visual-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 360px;
+}
+
+.lottie-spoil-stage {
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 4 / 3;
+}
+
+/* Testimonials & 200k+ Installs Section */
+.testimonials-section {
+  padding: 72px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.testimonials-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-coral);
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+.testimonials-controls-wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.installs-stat-pill {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 14px 22px;
+}
+
+.stat-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-value {
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.stat-label {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 34px;
+  background-color: var(--border-subtle);
+}
+
+.reviews-scroll-btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.scroll-arrow-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.scroll-arrow-btn:hover {
+  background-color: var(--bg-card);
+  border-color: var(--text-primary);
+}
+
+/* Horizontal Scrollable Reviews Box */
+.reviews-scroll-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-bottom: 14px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+}
+
+.reviews-scroll-track::-webkit-scrollbar {
+  height: 6px;
+}
+
+.reviews-scroll-track::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 999px;
+}
+
+.reviews-scroll-track::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+}
+
+.testimonial-card {
+  flex: 0 0 360px;
+  max-width: 86vw;
+  scroll-snap-align: start;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.testimonial-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.testimonial-stars {
+  color: #f5b942;
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+}
+
+.testimonial-source {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.testimonial-quote {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin: 14px 0 0;
+}
+
+.testimonial-footer-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.testimonial-author {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.testimonial-date {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* NotchOwl-inspired Collapsible FAQ Section */
+.faq-section {
+  padding: 72px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.faq-split-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.faq-left-sticky {
+  position: sticky;
+  top: 32px;
+}
+
+.faq-big-title {
+  font-size: clamp(2.1rem, 3.8vw, 3rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  margin: 0 0 16px;
+}
+
+.faq-left-sub {
+  font-size: 1.02rem;
+  color: var(--text-secondary);
+  margin: 0 0 24px;
+  max-width: 340px;
+}
+
+.faq-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--accent-coral);
+  transition: color 0.15s ease;
+}
+
+.faq-contact-link:hover {
+  color: #ff866e;
+  text-decoration: none;
+}
+
+.faq-group-kicker {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin: 0 0 12px;
+}
+
+.faq-accordion-list {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.faq-accordion-item {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.faq-accordion-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 1.04rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  user-select: none;
+  transition: color 0.15s ease;
+}
+
+.faq-accordion-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-accordion-item summary:hover {
+  color: var(--accent-coral);
+}
+
+.faq-plus-icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  transition: transform 0.2s ease, color 0.15s ease;
+}
+
+.faq-accordion-item[open] .faq-plus-icon {
+  transform: rotate(45deg);
+  color: var(--accent-coral);
+}
+
+.faq-accordion-body {
+  padding: 0 28px 22px 0;
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+/* Compact Footer (Strictly left-aligned logo & description) */
+.site-footer {
+  position: relative;
+  background-color: #111214;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 44px 0 0;
+  margin-top: 24px;
+  overflow: hidden;
+}
+
+.footer-compact-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 28px;
+  padding-bottom: 28px;
+}
+
+.footer-brand-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.footer-brand-link {
+  display: inline-flex;
+  align-items: flex-start;
+}
+
+.footer-brand-desc {
+  margin: 12px 0 0;
+  max-width: 340px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #8b909e;
+  text-align: left;
+}
+
+.footer-nav-row {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 28px 72px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #c4c7d0;
+}
+
+.footer-nav-row a {
+  color: #c4c7d0;
+  transition: color 0.15s ease;
+}
+
+.footer-nav-row a:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-contact-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.footer-contact-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #8b909e;
+}
+
+.footer-credit {
+  margin: 0 0 18px;
+  font-size: 0.85rem;
+  color: #8b909e;
+  text-align: left;
+}
+
+.footer-heart {
+  color: var(--accent-coral);
+}
+
+.footer-compact-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 20px 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.85rem;
+  color: #8b909e;
+}
+
+.footer-legal-inline {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-legal-sep {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.footer-legal-inline a {
+  color: #8b909e;
+  transition: color 0.15s ease;
+}
+
+.footer-legal-inline a:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-social-pills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-icon-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background-color: #1c1e22;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  color: #a0a5b5;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.footer-icon-pill:hover {
+  background-color: #262930;
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-icon-pill svg {
+  width: 15px;
+  height: 15px;
+}
+
+.footer-watermark {
+  position: relative;
+  z-index: 1;
+  max-width: var(--max-width);
+  margin: 0 auto -22px;
+  padding: 0 24px;
+  text-align: center;
+  font-size: clamp(4.2rem, 14vw, 11rem);
+  font-weight: 800;
+  line-height: 0.84;
+  letter-spacing: -0.04em;
+  color: rgba(255, 255, 255, 0.045);
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Subpages: Privacy, Terms */
+.doc-wrapper {
+  padding: 56px 0 80px;
+}
+
+.doc-card {
+  max-width: 840px;
+  margin: 0 auto;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 48px 52px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.doc-title {
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  font-weight: 700;
+  margin: 0 0 8px;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+.doc-updated {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin: 0 0 36px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.doc-content h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 32px 0 12px;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+.doc-content p,
+.doc-content li {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.72;
+  margin: 0 0 14px;
+}
+
+.doc-content strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.doc-content a {
+  color: var(--accent-coral);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.doc-content a:hover {
+  color: #ff866e;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  .faq-split-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .faq-left-sticky {
+    position: static;
+  }
+}
+
+@media (max-width: 860px) {
+  .hero-grid,
+  .showcase-grid,
+  .feature-row,
+  .spoil-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .feature-row.reverse .feature-visual,
+  .feature-row.reverse .feature-copy {
+    order: unset;
+  }
+
+  .phone-mockups {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-contact-block {
+    align-items: flex-start;
+  }
+
+  .doc-card {
+    padding: 32px 24px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container nav-inner">
+    <a href="../index.html" aria-label="Kyupid Home">
+      <div class="brand-lockup">
+  <img src="../assets/logo-white-final.svg" alt="kyupid" class="brand-logo-img" />
+  <span class="brand-tagline">Spoil your Partner!</span>
+</div>
+    </a>
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="../index.html#product">Product</a>
+      <a href="../index.html#reviews">Reviews</a>
+      <a href="../index.html#faqs">FAQs</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container doc-wrapper">
+    <div class="doc-card doc-content">
+      <h1 class="doc-title">Privacy Policy</h1>
+      <p class="doc-updated">Last updated January 16, 2026</p>
+
+      <p>This privacy notice for Kyupid ("we," "us," or "our"), describes how and why we might collect, store, use, and/or share ("process") your information when you use our services ("Services") including our mobile application available on iOS and Android, as well as this website.</p>
+
+      <h2>1. WHAT INFORMATION DO WE COLLECT?</h2>
+      <p><strong>Personal information you disclose to us</strong></p>
+      <p>We collect personal information that you voluntarily provide to us when you register on the Services, including your name and email address. We do not collect any other personal information.</p>
+      <p><strong>Sensitive Information</strong></p>
+      <p>We do not process sensitive information.</p>
+      <p><strong>Information automatically collected</strong></p>
+      <p>We automatically collect certain information when you visit, use, or navigate the Services. This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your IP address, browser and device characteristics, operating system, language preferences, referring URLs, device name, country, location, information about how and when you use our Services, and other technical information. This information is primarily needed to maintain the security and operation of our Services, and for our internal analytics and reporting purposes.</p>
+
+      <h2>2. HOW DO WE PROCESS YOUR INFORMATION?</h2>
+      <p>We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent. We do not use your information for marketing purposes.</p>
+
+      <h2>3. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?</h2>
+      <p>We may engage third-party service providers to perform services on our behalf, including analytics, cloud hosting, push notifications, crash reporting, and payment processing. These providers only process your information as necessary to provide their services and are not permitted to use your personal information for any other purpose. Kyupid remains responsible for the protection of your information.</p>
+      <p>We do not share your personal information with other third parties for marketing or other purposes not described above.</p>
+
+      <h2>4. DO WE USE COOKIES?</h2>
+      <p>We do not use advertising cookies or third-party analytics tracking on our website. Only essential technical storage required by your browser or hosting provider to deliver the site securely may be used.</p>
+
+      <h2>5. HOW DO WE HANDLE YOUR SOCIAL LOGINS?</h2>
+      <p>Our Services offer you the ability to register and log in using your Google account or Apple account. Where you choose to do this, we will receive certain profile information about you from your account provider. The profile information we receive may include your name and email address.</p>
+      <p>We will use the information we receive only for the purposes that are described in this privacy policy or that are otherwise made clear to you on the relevant Services. Please note that we do not control, and are not responsible for, other uses of your personal information by your third-party account provider. We recommend that you review their privacy policy to understand how they collect, use, and share your personal information, and how you can set your privacy preferences on their sites and apps.</p>
+
+      <h2>6. IN-APP PURCHASE INFORMATION</h2>
+      <p>6.1 All payments are processed exclusively by the platform (Apple App Store or Google Play Store). Kyupid does not collect or store your credit card or banking information.</p>
+      <p>6.2 Payment and transaction data (e.g., purchase ID, item purchased, date of purchase) may be received by Kyupid solely to provide, manage, and restore your digital purchases.</p>
+      <p>6.3 To restore purchases on the same or different devices, Kyupid accesses the relevant transaction information from your platform account to verify your entitlements.</p>
+      <p>6.4 Apple and Google act as third-party processors of your payment information. Their use of your data is governed by their respective privacy policies, not Kyupid's.</p>
+      <p>6.5 Purchase-related information is only used to provide access to digital goods, enable purchase restoration, prevent fraud, and comply with applicable laws. Kyupid retains purchase-related information only as long as necessary to fulfill these purposes, or as required by law.</p>
+      <p>6.6 Kyupid does not use purchase information for marketing or advertising purposes.</p>
+
+      <h2>7. IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?</h2>
+      <p>Our servers are located in the United States. If you are accessing our Services from outside, please be aware that your information may be transferred to, stored, and processed by us in our facilities.</p>
+      <p>If you are a resident in the European Economic Area (EEA) or United Kingdom (UK), then these countries may not necessarily have data protection laws or other similar laws as comprehensive as those in your country. However, we will take all necessary measures to protect your personal information in accordance with this privacy notice and applicable law.</p>
+
+      <h2>8. HOW LONG DO WE KEEP YOUR INFORMATION?</h2>
+      <p>We will only keep your personal information for as long as it is necessary for the purposes set out in this privacy policy, unless a longer retention period is required or permitted by law (such as tax, accounting, or other legal requirements).</p>
+      <p>When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize such information, or, if this is not possible (for example, because your personal information has been stored in backup archives), then we will securely store your personal information and isolate it from any further processing until deletion is possible.</p>
+
+      <h2>9. DO WE COLLECT INFORMATION FROM MINORS?</h2>
+      <p>We do not knowingly solicit data from or market to children under 16 years of age. By using the Services, you represent that you are at least 16 or that you are the parent or guardian of such a minor and consent to such minor dependent's use of the Services. If you become aware of any data we may have collected from children under age 16, please contact us at <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>.</p>
+
+      <h2>10. WHAT ARE YOUR PRIVACY RIGHTS?</h2>
+      <p>If you are located in the EEA or UK and you believe we are unlawfully processing your personal information, you also have the right to complain to your local data protection supervisory authority. You can find their contact details here: <a href="https://ec.europa.eu/justice/data-protection/bodies/authorities/index_en.htm" target="_blank" rel="noopener noreferrer">ec.europa.eu/justice/data-protection/bodies/authorities/index_en.htm</a>.</p>
+      <p>If you are located in Switzerland, the contact details for the data protection authorities are available here: <a href="https://www.edoeb.admin.ch/edoeb/en/home.html" target="_blank" rel="noopener noreferrer">edoeb.admin.ch/edoeb/en/home.html</a>.</p>
+      <p>Withdrawing your consent: If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw your consent at any time by contacting us through <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>.</p>
+      <p>However, please note that this will not affect the lawfulness of the processing before its withdrawal, nor when applicable law allows, will it affect the processing of your personal information conducted in reliance on lawful processing grounds other than consent.</p>
+
+      <h2>11. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?</h2>
+      <p>Based on the applicable laws of your country, you may have the right to request access to the personal information we collect from you, change that information, or delete it. To request to review or update your personal information, please submit a request by emailing us through <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>. You can delete your personal information by going to the Account section.</p>
+
+      <h2>12. CONTROLS FOR DO-NOT-TRACK FEATURES</h2>
+      <p>Most web browsers and some mobile operating systems and mobile applications include a Do-Not-Track ("DNT") feature or setting you can activate to signal your privacy preference not to have data about your online browsing activities monitored and collected. At this stage no uniform technology standard for recognizing and implementing DNT signals has been finalized. As such, we do not currently respond to DNT browser signals or any other mechanism that automatically communicates your choice not to be tracked online. If a standard for online tracking is adopted that we must follow in the future, we will inform you about that practice in a revised version of this privacy policy.</p>
+
+      <h2>13. DO CALIFORNIA RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?</h2>
+      <p>California Civil Code Section 1798.83, also known as the "Shine The Light" law, permits our users who are California residents to request and obtain from us, once a year and free of charge, information about categories of personal information (if any) we disclosed to third parties for direct marketing purposes and the names and addresses of all third parties with which we shared personal information in the immediately preceding calendar year. If you are a California resident and would like to make such a request, please submit your request in writing to us using the contact information provided below.</p>
+      <p>If you are under 18 years of age, reside in California, and have a registered account with Services, you have the right to request removal of unwanted data that you publicly post on the Services. To request removal of such data, please contact us using the contact information provided below and include the email address associated with your account and a statement that you reside in California. We will make sure the data is not publicly displayed on the Services, but please be aware that the data may not be completely or comprehensively removed from all our systems (e.g., backups, etc.).</p>
+
+      <h2>14. DO WE MAKE UPDATES TO THIS NOTICE?</h2>
+      <p>We may update this privacy notice from time to time. The updated version will be indicated by an updated "Revised" date and the updated version will be effective as soon as it is accessible. If we make material changes to this privacy notice, we may notify you either by prominently posting a notice of such changes or by directly sending you a notification. We encourage you to review this privacy notice frequently to be informed of how we are protecting your information.</p>
+
+      <h2>15. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?</h2>
+      <p>If you have questions or comments about this notice, you can email us at <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-compact-top">
+      <div class="footer-brand-col">
+        <a href="../index.html" class="footer-brand-link" aria-label="Kyupid Home">
+          <img src="../assets/logo-white-final.svg" alt="kyupid" class="brand-logo-img" />
+        </a>
+        <p class="footer-brand-desc">Shared tasks, shopping lists, events, notes, and kyupons for couples on iOS &amp; Android.</p>
+      </div>
+      <nav class="footer-nav-row" aria-label="Footer Navigation">
+        <div class="footer-contact-block">
+          <span class="footer-contact-label">Also by us</span>
+          <a href="https://www.kyupid.com/pommmo" target="_blank" rel="noopener noreferrer">pommmo &#8599;</a>
+        </div>
+        <div class="footer-contact-block">
+          <span class="footer-contact-label">Contact Us</span>
+          <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>
+        </div>
+      </nav>
+    </div>
+
+    <p class="footer-credit">Built with <span class="footer-heart" aria-label="love">&hearts;</span> in India by Rahul Ramakrishna and Hari Aditya</p>
+
+    <div class="footer-compact-bottom">
+      <div class="footer-legal-inline">
+        <span>&copy; 2026 Kyupid. All rights reserved.</span>
+        <span class="footer-legal-sep">|</span>
+        <a href="../terms/">Terms</a>
+        <span class="footer-legal-sep">|</span>
+        <a href="../privacy/">Privacy</a>
+      </div>
+      <div class="footer-social-pills">
+        <a href="https://www.instagram.com/kyupidapp/" target="_blank" rel="noopener noreferrer" class="footer-icon-pill" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://twitter.com/kyupidapp" target="_blank" rel="noopener noreferrer" class="footer-icon-pill" aria-label="X.com"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="https://www.tiktok.com/@kyupidapp" target="_blank" rel="noopener noreferrer" class="footer-icon-pill" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+        <a href="https://www.youtube.com/channel/UCGB6rV69Z3_7icZhkqZFMzw" target="_blank" rel="noopener noreferrer" class="footer-icon-pill" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-watermark" aria-hidden="true">Kyupid</div>
+</footer>
+</body>
+</html>

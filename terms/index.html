@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms &amp; Conditions — Kyupid</title>
+  <meta name="description" content="Terms and Conditions for Kyupid, the shared productivity app for couples." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Terms &amp; Conditions — Kyupid" />
+  <meta property="og:description" content="Terms and Conditions for Kyupid, the shared productivity app for couples." />
+  <meta property="og:image" content="../assets/organise-lives.png" />
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="../assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+/* Kyupid Static Site Stylesheet - Dark Minimalist Couples Productivity Aesthetic */
+:root {
+  --bg-canvas: #0e1012;
+  --bg-surface: #16181c;
+  --bg-card: #1d2025;
+  --text-primary: #ffffff;
+  --text-secondary: #c4c7d0;
+  --text-muted: #8b909e;
+  --accent-coral: #e56b52;
+  --accent-purple: #6b5ce7;
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --max-width: 1120px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #0e1012 !important;
+  color: #ffffff !important;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Header / Nav */
+.site-header {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  background-color: #0e1012;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.brand-lockup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.brand-logo-img {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+
+.brand-tagline {
+  font-size: 0.85rem;
+  color: var(--accent-coral);
+  font-weight: 500;
+  padding-left: 0;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.nav-links a {
+  color: var(--text-secondary);
+  transition: color 0.15s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+  padding: 56px 0 56px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.hero-visual {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, rgba(107, 92, 231, 0.16), transparent 72%);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+}
+
+.lottie-hero-stage {
+  width: 100%;
+  max-width: 460px;
+  aspect-ratio: 1 / 1;
+}
+
+.hero-headline {
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  margin: 0 0 20px;
+}
+
+.hero-subcopy {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+  margin: 0 0 30px;
+  max-width: 500px;
+}
+
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.store-badge-link {
+  display: inline-block;
+  line-height: 0;
+  border-radius: 10px;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.store-badge-link:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+  text-decoration: none;
+}
+
+.store-badge-img {
+  height: 52px;
+  width: auto;
+  display: block;
+}
+
+/* Showcase Banner */
+.showcase-section {
+  padding: 64px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.vertical-stack-headline {
+  font-size: clamp(2.4rem, 4.4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin: 0 0 18px;
+}
+
+.showcase-subnote {
+  font-size: 1.02rem;
+  color: var(--text-secondary);
+  margin: 0;
+  max-width: 320px;
+}
+
+.phone-mockups {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.phone-mockup-img {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 36px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+/* Feature Rows */
+.features-section {
+  padding: 64px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.feature-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 64px;
+}
+
+.feature-row:last-child {
+  margin-bottom: 0;
+}
+
+.feature-row.reverse .feature-visual {
+  order: 2;
+}
+
+.feature-row.reverse .feature-copy {
+  order: 1;
+}
+
+.feature-visual {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 360px;
+}
+
+.feature-img {
+  width: 100%;
+  max-width: 340px;
+  max-height: 340px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.feature-heading {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 700;
+  margin: 0 0 14px;
+  letter-spacing: -0.02em;
+}
+
+.feature-text {
+  font-size: 1.08rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Spoil Each Other Banner */
+.spoil-banner {
+  padding: 64px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.spoil-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.spoil-headline {
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.spoil-visual-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 360px;
+}
+
+.lottie-spoil-stage {
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 4 / 3;
+}
+
+/* Testimonials & 200k+ Installs Section */
+.testimonials-section {
+  padding: 72px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.testimonials-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-coral);
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+.testimonials-controls-wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.installs-stat-pill {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 14px 22px;
+}
+
+.stat-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-value {
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.stat-label {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 34px;
+  background-color: var(--border-subtle);
+}
+
+.reviews-scroll-btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.scroll-arrow-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.scroll-arrow-btn:hover {
+  background-color: var(--bg-card);
+  border-color: var(--text-primary);
+}
+
+/* Horizontal Scrollable Reviews Box */
+.reviews-scroll-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-bottom: 14px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+}
+
+.reviews-scroll-track::-webkit-scrollbar {
+  height: 6px;
+}
+
+.reviews-scroll-track::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 999px;
+}
+
+.reviews-scroll-track::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+}
+
+.testimonial-card {
+  flex: 0 0 360px;
+  max-width: 86vw;
+  scroll-snap-align: start;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.testimonial-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.testimonial-stars {
+  color: #f5b942;
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+}
+
+.testimonial-source {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.testimonial-quote {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin: 14px 0 0;
+}
+
+.testimonial-footer-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.testimonial-author {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.testimonial-date {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* NotchOwl-inspired Collapsible FAQ Section */
+.faq-section {
+  padding: 72px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.faq-split-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.faq-left-sticky {
+  position: sticky;
+  top: 32px;
+}
+
+.faq-big-title {
+  font-size: clamp(2.1rem, 3.8vw, 3rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  margin: 0 0 16px;
+}
+
+.faq-left-sub {
+  font-size: 1.02rem;
+  color: var(--text-secondary);
+  margin: 0 0 24px;
+  max-width: 340px;
+}
+
+.faq-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--accent-coral);
+  transition: color 0.15s ease;
+}
+
+.faq-contact-link:hover {
+  color: #ff866e;
+  text-decoration: none;
+}
+
+.faq-group-kicker {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin: 0 0 12px;
+}
+
+.faq-accordion-list {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.faq-accordion-item {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.faq-accordion-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 1.04rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  user-select: none;
+  transition: color 0.15s ease;
+}
+
+.faq-accordion-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-accordion-item summary:hover {
+  color: var(--accent-coral);
+}
+
+.faq-plus-icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  transition: transform 0.2s ease, color 0.15s ease;
+}
+
+.faq-accordion-item[open] .faq-plus-icon {
+  transform: rotate(45deg);
+  color: var(--accent-coral);
+}
+
+.faq-accordion-body {
+  padding: 0 28px 22px 0;
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+/* Compact Footer (Strictly left-aligned logo & description) */
+.site-footer {
+  position: relative;
+  background-color: #111214;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 44px 0 0;
+  margin-top: 24px;
+  overflow: hidden;
+}
+
+.footer-compact-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 28px;
+  padding-bottom: 28px;
+}
+
+.footer-brand-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.footer-brand-link {
+  display: inline-flex;
+  align-items: flex-start;
+}
+
+.footer-brand-desc {
+  margin: 12px 0 0;
+  max-width: 340px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #8b909e;
+  text-align: left;
+}
+
+.footer-nav-row {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 28px 72px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #c4c7d0;
+}
+
+.footer-nav-row a {
+  color: #c4c7d0;
+  transition: color 0.15s ease;
+}
+
+.footer-nav-row a:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-contact-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.footer-contact-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #8b909e;
+}
+
+.footer-credit {
+  margin: 0 0 18px;
+  font-size: 0.85rem;
+  color: #8b909e;
+  text-align: left;
+}
+
+.footer-heart {
+  color: var(--accent-coral);
+}
+
+.footer-compact-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 20px 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.85rem;
+  color: #8b909e;
+}
+
+.footer-legal-inline {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-legal-sep {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.footer-legal-inline a {
+  color: #8b909e;
+  transition: color 0.15s ease;
+}
+
+.footer-legal-inline a:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-social-pills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-icon-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background-color: #1c1e22;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  color: #a0a5b5;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.footer-icon-pill:hover {
+  background-color: #262930;
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-icon-pill svg {
+  width: 15px;
+  height: 15px;
+}
+
+.footer-watermark {
+  position: relative;
+  z-index: 1;
+  max-width: var(--max-width);
+  margin: 0 auto -22px;
+  padding: 0 24px;
+  text-align: center;
+  font-size: clamp(4.2rem, 14vw, 11rem);
+  font-weight: 800;
+  line-height: 0.84;
+  letter-spacing: -0.04em;
+  color: rgba(255, 255, 255, 0.045);
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Subpages: Privacy, Terms */
+.doc-wrapper {
+  padding: 56px 0 80px;
+}
+
+.doc-card {
+  max-width: 840px;
+  margin: 0 auto;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 48px 52px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.doc-title {
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  font-weight: 700;
+  margin: 0 0 8px;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+.doc-updated {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin: 0 0 36px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.doc-content h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 32px 0 12px;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+.doc-content p,
+.doc-content li {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.72;
+  margin: 0 0 14px;
+}
+
+.doc-content strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.doc-content a {
+  color: var(--accent-coral);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.doc-content a:hover {
+  color: #ff866e;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  .faq-split-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .faq-left-sticky {
+    position: static;
+  }
+}
+
+@media (max-width: 860px) {
+  .hero-grid,
+  .showcase-grid,
+  .feature-row,
+  .spoil-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .feature-row.reverse .feature-visual,
+  .feature-row.reverse .feature-copy {
+    order: unset;
+  }
+
+  .phone-mockups {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-contact-block {
+    align-items: flex-start;
+  }
+
+  .doc-card {
+    padding: 32px 24px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container nav-inner">
+    <a href="../index.html" aria-label="Kyupid Home">
+      <div class="brand-lockup">
+  <img src="../assets/logo-white-final.svg" alt="kyupid" class="brand-logo-img" />
+  <span class="brand-tagline">Spoil your Partner!</span>
+</div>
+    </a>
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="../index.html#product">Product</a>
+      <a href="../index.html#reviews">Reviews</a>
+      <a href="../index.html#faqs">FAQs</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container doc-wrapper">
+    <div class="doc-card doc-content">
+      <h1 class="doc-title">Terms &amp; Conditions</h1>
+      <p class="doc-updated">Last updated January 16, 2026</p>
+
+      <p>Kyupid is licensed to You ('End-User') by Kyupid ('Licensor'), for use only under the terms of this 'Licence Agreement'.</p>
+      <p>By downloading the Licensed Application from Apple's software distribution platform ('App Store') and Google's software distribution platform ('Play Store'), and any update thereto (as permitted by this Licence Agreement), You indicate that You agree to be bound by all of the terms and conditions of this Licence Agreement, and that You accept this Licence Agreement. App Store and Play Store are referred to in this Licence Agreement as 'Services'.</p>
+      <p>The parties of this Licence Agreement acknowledge that the Services are not a Party to this Licence Agreement and are not bound by any provisions or obligations with regard to the Licensed Application, such as warranty, liability, maintenance and support thereof. Kyupid, not the Services, is solely responsible for the Licensed Application and the content thereof.</p>
+      <p>This Licence Agreement may not provide for usage rules for the Licensed Application that are in conflict with the latest <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener noreferrer">Apple Media Services Terms and Conditions</a> and <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a> ('Usage Rules'). Kyupid acknowledges that it had the opportunity to review the Usage Rules and this Licence Agreement is not conflicting with them.</p>
+      <p>Kyupid when purchased or downloaded through the Services, is licensed to You for use only under the terms of this Licence Agreement. The Licensor reserves all rights not expressly granted to You. Kyupid is to be used on devices that operate with Apple's operating systems ('iOS') or Google's operating system ('Android').</p>
+
+      <h2>1. THE APPLICATION</h2>
+      <p>Kyupid ('Licensed Application') is a piece of software created to help couples manage their daily lives and is customised for iOS and Android mobile devices ('Devices'). It is used to facilitate sharing of shopping items, tasks, events, routines, notes and coupons between couples.</p>
+      <p>The Licensed Application is not tailored to comply with industry-specific regulations (like the Health Insurance Portability and Accountability Act (HIPAA), Federal Information Security Management Act (FISMA), etc.), so if your interactions would be subjected to such laws, you may not use this Licensed Application.</p>
+
+      <h2>2. SCOPE OF LICENCE</h2>
+      <p>2.1 You are given a non-transferable, non-exclusive, non-sublicensable licence to install and use the Licensed Application on any Devices that You (End-User) own or control and as permitted by the Usage Rules.</p>
+      <p>2.2 This licence will also govern any updates of the Licensed Application provided by Licensor that replace, repair, and/or supplement the first Licensed Application, unless a separate licence is provided for such update, in which case the terms of that new licence will govern.</p>
+      <p>2.3 You may not share or make the Licensed Application available to third parties (unless to the degree allowed by the Usage Rules, and with Kyupid's prior written consent), sell, rent, lend, lease or otherwise redistribute the Licensed Application.</p>
+      <p>2.4 You may not reverse engineer, translate, disassemble, integrate, decompile, remove, modify, combine, create derivative works or updates of, adapt, or attempt to derive the source code of the Licensed Application, or any part thereof (except with Kyupid's prior written consent).</p>
+      <p>2.5 You may not copy (excluding when expressly authorised by this licence and the Usage Rules) or alter the Licensed Application or portions thereof. You may create and store copies only on devices that You own or control for backup keeping under the terms of this licence, the Usage Rules, and any other terms and conditions that apply to the device or software used. You may not remove any intellectual property notices. You acknowledge that no unauthorised third parties may gain access to these copies at any time. If you sell your Devices to a third party, you must remove the Licensed Application from the Devices before doing so.</p>
+      <p>2.6 Violations of the obligations mentioned above, as well as the attempt of such infringement, may be subject to prosecution and damages.</p>
+      <p>2.7 Licensor reserves the right to modify the terms and conditions of licensing.</p>
+      <p>2.8 Nothing in this licence should be interpreted to restrict third-party terms. When using the Licensed Application, You must ensure that You comply with applicable third-party terms and conditions.</p>
+
+      <h2>3. TECHNICAL REQUIREMENTS</h2>
+      <p>3.1 The Licensed Application requires a firmware version iOS 12, Android 10 or higher. Licensor recommends using the latest version of the firmware.</p>
+      <p>3.2 Licensor attempts to keep the Licensed Application updated so that it complies with modified/new versions of the firmware and new hardware. You are not granted rights to claim such an update.</p>
+      <p>3.3 You acknowledge that it is Your responsibility to confirm and determine that the app end-user device on which You intend to use the Licensed Application satisfies the technical specifications mentioned above.</p>
+      <p>3.4 Licensor reserves the right to modify the technical specifications as it sees appropriate at any time.</p>
+
+      <h2>4. MAINTENANCE AND SUPPORT</h2>
+      <p>4.1 Kyupid may, but is not obligated to, provide any maintenance, technical or other support for the Licensed Application.</p>
+      <p>4.2 Kyupid and the End-User acknowledge that the Services have no obligation whatsoever to furnish any maintenance and support services with respect to the Licensed Application.</p>
+
+      <h2>5. IN-APP PURCHASES &amp; DIGITAL GOODS</h2>
+      <p>5.1 Purchases are processed by Apple/Google; pricing and taxes are set/displayed by the platform.</p>
+      <p>5.2 Purchases are for personal, non-transferable use and tied to the platform account.</p>
+      <p>5.3 Availability and pricing may change at any time.</p>
+      <p>5.4 All digital goods and in-app purchases are final and non-refundable. Kyupid does not offer refunds for digital goods, including avatar packs, under any circumstances. Refunds may only be processed in accordance with Apple's App Store and Google Play Store refund policies.</p>
+      <p>5.5 Users may restore eligible purchases using the 'Restore Purchases' feature. Restoration depends on the App Store/Play Store and may not be available in all circumstances.</p>
+      <p>5.6 Digital goods, including avatar packs and other in-app items, have no monetary value outside the Licensed Application, are non-transferable, non-redeemable, and cannot be exchanged for cash or any other goods or services. Kyupid reserves the right to modify, replace, or remove digital goods at any time without liability.</p>
+
+      <h2>6. INTELLECTUAL PROPERTY</h2>
+      <p>6.1 Any text, content, graphics, user interfaces, trademarks, logos, sounds, artwork, and other intellectual property appearing on Kyupid, the website as well as the Kyupid app and database(s) (collectively referred to as 'Our Content'), are owned, controlled or licensed by the Licensor and are protected by copyright, trademark, data, database rights and/or other intellectual property law rights. All right, title and interest in and to Our Content remains with the Licensor at all times.</p>
+      <p>6.2 Kyupid grants you a non-exclusive, limited, personal, non-transferable, revocable, licence to access and use Our Content, without the right to sublicense, under the following conditions:<br />
+      you shall not use, sell, modify, or distribute Our Content except as permitted by the functionality of the App;<br />
+      you shall not use our name in metatags, keywords and/or hidden text;<br />
+      you shall not create derivative works from Our Content or scrape, disable, decompile, analyse or in any way commercially exploit Our Content, in whole or in part, in any way; and<br />
+      you shall use Our Content for lawful purposes only.<br />
+      We reserve all other rights.</p>
+      <p>6.3 The Licensed Application does not offer users the ability to submit or post content.</p>
+      <p>6.4 You agree not to use the Licensed Application in any manner that is unlawful, abusive, harassing, defamatory, harmful, or otherwise objectionable, or that interferes with the operation or security of the Licensed Application. Kyupid reserves the right to suspend or terminate access for violations of this provision.</p>
+      <p>6.5 Kyupid is not responsible for any content, communications, or interactions between users of the Licensed Application. We do not monitor, endorse, or mediate user-shared content, including shared tasks, notes, kyupons, or other data. You acknowledge that any disputes, misunderstandings, or damages arising from user-to-user interactions are solely between the users involved, and Kyupid shall have no liability in connection with such disputes.</p>
+
+      <h2>7. LIABILITY</h2>
+      <p>Licensor takes no accountability or responsibility for any damages caused due to a breach of duties according to Section 2 of this Licence Agreement. To avoid data loss, You are required to make use of backup functions of the Licensed Application to the extent allowed by applicable third-party terms and conditions of use. You are aware that in case of alterations or manipulations of the Licensed Application, You will not have access to the Licensed Application.</p>
+
+      <h2>7A. LIMITATION OF LIABILITY</h2>
+      <p>To the fullest extent permitted by applicable law, Kyupid shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of profits, loss of data, loss of goodwill, emotional distress, or relationship disputes arising out of or in connection with your use of the Licensed Application. Nothing in this Licence Agreement shall exclude or limit Kyupid's liability for death or personal injury caused by negligence, fraud, or any liability that cannot be excluded under applicable law. Subject to the foregoing, Kyupid's total aggregate liability to You for any claim arising out of or relating to this Licence Agreement or the Licensed Application shall not exceed the total amount paid by You (if any) for the Licensed Application or in-app purchases in the twelve (12) months preceding the event giving rise to the claim.</p>
+
+      <h2>7B. INDEMNIFICATION</h2>
+      <p>You agree to indemnify, defend, and hold harmless Kyupid, its directors, officers, employees, contractors, and affiliates from and against any and all claims, liabilities, damages, losses, and expenses (including reasonable legal fees) arising out of or related to: (a) your use or misuse of the Licensed Application; (b) your breach of this Licence Agreement; (c) your violation of any applicable law or regulation; or (d) any claim by a third party arising from your actions or interactions through the Licensed Application. Kyupid reserves the right, at its own expense, to assume the exclusive defence and control of any matter otherwise subject to indemnification by You, in which case You agree to cooperate fully with such defence.</p>
+
+      <h2>8. PRIVACY</h2>
+      <p>For information about how Kyupid collects, uses, and shares your personal data, please check out our <a href="../privacy/">Privacy Policy</a>. By using Kyupid, you acknowledge that we may use such data in accordance with our Privacy Policy.</p>
+
+      <h2>9. WARRANTY</h2>
+      <p>9.1 Our Content is provided to You "as is" and "as available" without warranty of any kind, either express or implied, including but not limited to, fitness for a particular purpose, title, or non-infringement.</p>
+      <p>9.2 Should applicable law not permit the foregoing exclusion of express or implied warranties, then we grant the minimum express or implied warranty required by applicable law. No advice or information, whether oral or written, shall create any warranty, representation or guarantee not expressly stated in this section.</p>
+      <p>9.3 Additionally, we do not make any warranties that Our Content will be provided to You uninterrupted, secure or error free or that your use of Our Content will meet your expectations. Your use of Our Content is at your own risk. You are solely responsible for your interactions on the app with other users.</p>
+
+      <h2>10. LEGAL COMPLIANCE</h2>
+      <p>You represent and warrant that You are not located in a country that is subject to a US Government embargo, or that has been designated by the US Government as a 'terrorist supporting' country; and that You are not listed on any US Government list of prohibited or restricted parties.</p>
+
+      <h2>11. CONTACT INFORMATION</h2>
+      <p>For general inquiries, complaints, questions or claims concerning the Licensed Application, please contact us through <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>.</p>
+
+      <h2>12. TERMINATION</h2>
+      <p>The licence is valid until terminated by Kyupid or by You. Your rights under this licence will terminate automatically and without notice from Kyupid if You fail to adhere to any term(s) of this licence. Upon Licence termination, You shall stop all use of the Licensed Application, and destroy all copies, full or partial, of the Licensed Application.</p>
+
+      <h2>12A ACCOUNT TERMINATION, DATA DELETION AND INACTIVITY</h2>
+      <p>You may terminate your account at any time through the Licensed Application or by contacting Kyupid at <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>. Upon account termination, access to the Licensed Application will be revoked and your personal data will be deleted or anonymised in accordance with our Privacy Policy, except where retention is required by applicable law or for legitimate business purposes (including fraud prevention, dispute resolution, and compliance obligations). You acknowledge that certain content or data shared with another user (such as shared lists, tasks, notes, or kyupons) may remain accessible to that other user unless deleted by them, and that deletion of your account may be irreversible. Kyupid reserves the right to suspend, temporarily disable, or terminate accounts that are inactive for an extended period of time, provided reasonable notice is given where required by law. Termination or suspension of your account does not affect any accrued rights or obligations prior to termination.</p>
+
+      <h2>13. THIRD-PARTY TERMS OF AGREEMENTS AND BENEFICIARY</h2>
+      <p>Kyupid represents and warrants that Kyupid will comply with applicable third-party terms of agreement when using Licensed Application.</p>
+      <p>In Accordance with Section 9 of the 'Instructions for Minimum Terms of Developer's End-User Licence Agreement', both Apple and Google and their subsidiaries shall be third-party beneficiaries of this End User Licence Agreement and — upon Your acceptance of the terms and conditions of this Licence Agreement, both Apple and Google will have the right (and will be deemed to have accepted the right) to enforce this End User Licence Agreement against You as a third-party beneficiary thereof.</p>
+
+      <h2>14. INTELLECTUAL PROPERTY RIGHTS</h2>
+      <p>Kyupid and the End-User acknowledge that, in the event of any third-party claim that the Licensed Application or the End-User's possession and use of that Licensed Application infringes on the third party's intellectual property rights, Kyupid, and not the Services, will be solely responsible for the investigation, defence, settlement, and discharge or any such intellectual property infringement claims.</p>
+
+      <h2>15. APPLICABLE LAW</h2>
+      <p>This Licence Agreement is governed by the laws of the United Kingdom.</p>
+
+      <h2>16. MISCELLANEOUS</h2>
+      <p>16.1 If any of the terms of this agreement should be or become invalid, the validity of the remaining provisions shall not be affected. Invalid terms will be replaced by valid ones formulated in a way that will achieve the primary purpose.</p>
+      <p>16.2 We reserve the right to modify, amend or change the Licence Agreement at any time. If we do this then those changes will be reflected on this page and the effective date for the update will be posted at the top. Your continued use of the Licensed Application following any changes on this page constitutes your acceptance of the Licence Agreement. If you do not accept any of the updates to the Licence Agreement, you should stop using Kyupid immediately.</p>
+
+      <h2>17. AGE REQUIREMENT</h2>
+      <p>17.1 You must meet the minimum age requirement for your device's app store in order to use Kyupid. By using the Licensed Application, You represent and warrant that You meet this requirement. Kyupid reserves the right to suspend or terminate accounts found to be in violation of this Age Requirement. Age ratings may vary by country, and if underage users access the Licensed Application, you are responsible for supervising them. Kyupid is not liable for any interactions or content shared by underage users.</p>
+
+      <h2>18. FORCE MAJEURE</h2>
+      <p>Kyupid shall not be liable or responsible for any failure or delay in performance caused by events beyond our reasonable control, including but not limited to natural disasters, strikes, internet or network failures, server downtime, acts of government, war, terrorism, or other force majeure events. You acknowledge that the availability, functionality, or delivery of the Licensed Application may be temporarily disrupted due to such events, and Kyupid shall not be responsible for any resulting damages.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-compact-top">
+      <div class="footer-brand-col">
+        <a href="../index.html" class="footer-brand-link" aria-label="Kyupid Home">
+          <img src="../assets/logo-white-final.svg" alt="kyupid" class="brand-logo-img" />
+        </a>
+        <p class="footer-brand-desc">Shared tasks, shopping lists, events, notes, and kyupons for couples on iOS &amp; Android.</p>
+      </div>
+      <nav class="footer-nav-row" aria-label="Footer Navigation">
+        <div class="footer-contact-block">
+          <span class="footer-contact-label">Also by us</span>
+          <a href="https://www.kyupid.com/pommmo" target="_blank" rel="noopener noreferrer">pommmo &#8599;</a>
+        </div>
+        <div class="footer-contact-block">
+          <span class="footer-contact-label">Contact Us</span>
+          <a href="mailto:hello@kyupid.com">hello@kyupid.com</a>
+        </div>
+      </nav>
+    </div>
+
+    <p class="footer-credit">Built with <span class="footer-heart" aria-label="love">&hearts;</span> in India by Rahul Ramakrishna and Hari Aditya</p>
+
+    <div class="footer-compact-bottom">
+      <div class="footer-legal-inline">
+        <span>&copy; 2026 Kyupid. All rights reserved.</span>
+        <span class="footer-legal-sep">|</span>
+        <a href="../terms/">Terms</a>
+        <span class="footer-legal-sep">|</span>
+        <a href="../privacy/">Privacy</a>
+      </div>
+      <div class="footer-social-pills">
+        <a href="https://www.instagram.com/kyupidapp/" target="_blank" rel="noopener noreferrer" class="footer-icon-pill" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://twitter.com/kyupidapp" target="_blank" rel="noopener noreferrer" class="footer-icon-pill" aria-label="X.com"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="https://www.tiktok.com/@kyupidapp" target="_blank" rel="noopener noreferrer" class="footer-icon-pill" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+        <a href="https://www.youtube.com/channel/UCGB6rV69Z3_7icZhkqZFMzw" target="_blank" rel="noopener noreferrer" class="footer-icon-pill" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-watermark" aria-hidden="true">Kyupid</div>
+</footer>
+</body>
+</html>
